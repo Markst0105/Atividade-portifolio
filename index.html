@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Mark Seiji Takakura - Portfólio</title>
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex flex-column justify-content-center">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="#about" class="active"><i class="bi bi-person navicon"></i><span>Sobre Mim</span></a></li>
+        <li><a href="#skills"><i class="bi bi-bar-chart navicon"></i><span>Habilidades</span></a></li>
+        <li><a href="#projects"><i class="bi bi-briefcase navicon"></i><span>Projetos</span></a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contato</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+
+    <section id="about" class="about section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Sobre Mim</h2>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4 justify-content-center">
+          <div class="col-lg-8 content text-center">
+            <h2>Mark Seiji Takakura</h2>
+            
+            <p class="fst-italic py-3">
+              Estudante de Sistemas de informação na Universidade de São Paulo (ICMC)
+            </p>
+            
+            <p class="py-3">
+              Sou um estudante de graduação focado em princípios de sistemas de informação e engenharia de software, com forte interesse em arquitetura de sistemas, modelagem de banco de dados e otimização matemática. Gosto de enfrentar teorias computacionais desafiadoras, explorar linguagens formais e aplicar modelagem estruturada a cenários práticos do mundo real.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Habilidades</h2>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row">
+          
+          <div class="col-lg-6">
+            <h3 class="resume-title">Habilidades Interpessoais</h3>
+            <ul>
+              <li><i class="bi bi-chevron-right"></i> Resolução Analítica de Problemas</li>
+              <li><i class="bi bi-chevron-right"></i> Pesquisa e Documentação Técnica</li>
+              <li><i class="bi bi-chevron-right"></i> Planejamento de Projetos Complexos</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-6">
+            <h3 class="resume-title">Tecnologias</h3>
+            <div class="progress">
+              <span class="skill"><span>Java e Programação Orientada a Objetos</span></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%;"></div>
+              </div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>Modelagem de Banco de Dados (MER) e SQL</span></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width: 85%;"></div>
+              </div>
+            </div>
+            <div class="progress">
+              <span class="skill"><span>Solucionadores de Otimização (Gurobi, SCIP)</span></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 75%;"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="services section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Projetos</h2>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4 justify-content-center">
+
+          <div class="col-lg-5 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item item-cyan position-relative">
+              <div class="icon">
+                <i class="bi bi-database"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Arquitetura de Banco de Dados da FIA Formula 1</h3>
+              </a>
+              <p>Projetei um Modelo Entidade-Relacionamento (MER) abrangente para gerenciar dados históricos e futuros de corridas de Fórmula 1. A arquitetura conecta estruturalmente cidades, circuitos, pilotos e resultados de corridas, integrando entidades associativas com chaves substitutas para um desempenho otimizado de consultas.</p>
+              <br>
+              <p><strong>Tecnologias:</strong> Modelagem de Banco de Dados, MER, SQL</p>
+            </div>
+          </div>
+
+          <div class="col-lg-5 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item item-indigo position-relative">
+              <div class="icon">
+                <i class="bi bi-hdd-network"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Implementação de Rede Corporativa</h3>
+              </a>
+              <p>Desenvolvi e configurei uma topologia de rede robusta com cinco sub-redes. O projeto exigiu a implementação prática dos protocolos VLSM e RIPv2, além de uma rigorosa solução de problemas de DHCP, DNS e rotas de roteamento dinâmico para garantir a estabilidade da rede.</p>
+              <br>
+              <p><strong>Tecnologias:</strong> VLSM, RIPv2, Protocolos de Rede</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contato</h2>
+      </div>
+
+      <div class="container" data-aos="fade" data-aos-delay="100">
+        <div class="row gy-4 justify-content-center">
+          
+          <div class="col-lg-6 text-center">
+            
+            <div class="info-item d-flex flex-column align-items-center mb-4" data-aos="fade-up" data-aos-delay="200">
+              <i class="bi bi-envelope flex-shrink-0 mb-3" style="font-size: 32px; color: var(--accent-color);"></i>
+              <div>
+                <h3>Email</h3>
+                <p>markstakakura@usp.br</p>
+              </div>
+            </div>
+
+            <div class="social-links d-flex justify-content-center mb-4" style="gap: 15px;">
+              <a href="https://github.com/Markst0105" target="_blank" class="btn btn-outline-dark rounded-circle p-2"><i class="bi bi-github" style="font-size: 24px;"></i></a>
+              <a href="https://www.linkedin.com/in/mark-seiji-takakura-521692402/" target="_blank" class="btn btn-outline-primary rounded-circle p-2"><i class="bi bi-linkedin" style="font-size: 24px;"></i></a>
+            </div>
+
+            <div class="mt-4">
+              <a href="mailto:markstakakura@usp.br" class="btn btn-primary px-4 py-2" style="border-radius: 50px; background-color: var(--accent-color); border: none;">Entre em Contato</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <div id="preloader"></div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+  
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
